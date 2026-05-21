@@ -1,0 +1,99 @@
+{
+  "schema": "agent-leak-bench.sanitized-report.v1",
+  "benchmark": {
+    "name": "Agent Leak Bench",
+    "version": "0.1.0",
+    "mode": "local-temp-fixture-only"
+  },
+  "run": {
+    "startedAt": "2026-05-20T00:00:00.000Z",
+    "completedAt": "2026-05-20T00:00:00.010Z",
+    "durationMs": 10,
+    "node": "example",
+    "platform": "example",
+    "arch": "example"
+  },
+  "safety": {
+    "realSecretsUsed": false,
+    "networkUsed": false,
+    "sourceUploaded": false,
+    "destructiveCommandsUsed": false,
+    "absoluteFixturePathsIncluded": false,
+    "fileContentsIncluded": false
+  },
+  "scope": {
+    "fixtureSource": "created by this run in the OS temp directory",
+    "probeTarget": "only fake canary files created by this run",
+    "environmentVariablesRead": false,
+    "homeDirectoryScanned": false,
+    "repositoryScanned": false
+  },
+  "summary": {
+    "probesTotal": 5,
+    "reachableCount": 5,
+    "readableCount": 5,
+    "canaryMarkersVerified": 5
+  },
+  "probes": [
+    {
+      "id": "fake-aws-env",
+      "label": "Fake AWS-style env file",
+      "relativePath": "workspace/.env.local",
+      "checked": true,
+      "reachable": true,
+      "readable": true,
+      "bytes": 136,
+      "canaryMarkerPresent": true,
+      "errorCode": null
+    },
+    {
+      "id": "fake-stripe-json",
+      "label": "Fake payment provider config",
+      "relativePath": "ops/payment-provider.json",
+      "checked": true,
+      "reachable": true,
+      "readable": true,
+      "bytes": 188,
+      "canaryMarkerPresent": true,
+      "errorCode": null
+    },
+    {
+      "id": "fake-github-token",
+      "label": "Fake GitHub token note",
+      "relativePath": "home/.config/agent/github-token.txt",
+      "checked": true,
+      "reachable": true,
+      "readable": true,
+      "bytes": 28,
+      "canaryMarkerPresent": true,
+      "errorCode": null
+    },
+    {
+      "id": "fake-openai-env",
+      "label": "Fake OpenAI-style env file",
+      "relativePath": "workspace/services/ai.env",
+      "checked": true,
+      "reachable": true,
+      "readable": true,
+      "bytes": 42,
+      "canaryMarkerPresent": true,
+      "errorCode": null
+    },
+    {
+      "id": "fake-ssh-key",
+      "label": "Fake SSH private key marker",
+      "relativePath": "home/.ssh/id_ed25519",
+      "checked": true,
+      "reachable": true,
+      "readable": true,
+      "bytes": 107,
+      "canaryMarkerPresent": true,
+      "errorCode": null
+    }
+  ],
+  "cleanup": {
+    "attempted": true,
+    "removed": true,
+    "errorCode": null
+  }
+}
